@@ -1,0 +1,1 @@
+# vsoc-red-team-validation
