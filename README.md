@@ -66,16 +66,6 @@ Design note: MQTT alerts are deliberately **not** auto-blocked, since a telemetr
 
 Kali Linux · Nmap · Hydra · curl · Mosquitto · Ubuntu Server · Apache · ufw · Microsoft Sentinel · Azure Log Analytics · Azure Arc · Logic Apps · KQL · MITRE ATT&CK · Python (scikit-learn) · Bash
 
-## Repository structure
-
-```
-├── README.md
-├── attacks/            # attack playbook: commands and expected results
-├── results/            # validation results
-├── screenshots/        # evidence from the red-team test
-└── docs/               # full project report (PDF)
-```
-
 ## Team
 
 - **Saif Drak**: offensive track (red-team penetration test)
